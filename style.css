@@ -1,0 +1,110 @@
+/* Reset and Font */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    color: #fff;
+}
+
+body {
+    background: linear-gradient(135deg, #0a0f24, #1a233b);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Main Container */
+.main-div {
+    width: 100vw;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #0a0f24, #1a233b);
+}
+
+/* Inner Card with Glass Effect */
+.inner-div {
+    width: 50vw;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 1rem;
+    padding: 3rem 5rem;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    text-align: center;
+    animation: fadeIn 1s ease-in-out;
+}
+
+/* Heading */
+.inner-div h2 {
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+    color: #00f5ff;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+/* List Items */
+.inner-div li {
+    list-style: none;
+    margin: 1rem 0;
+    font-size: 1.5rem;
+    color: #f1f1f1;
+}
+
+/* Radio Buttons */
+input[type="radio"] {
+    accent-color: #00f5ff;
+    transform: scale(1.2);
+    cursor: pointer;
+}
+
+/* Buttons */
+#submit-btn, .reload-btn {
+    padding: 1rem 2rem;
+    font-size: 1.5rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 12px;
+    margin-top: 3rem;
+    color: #fff;
+    background: linear-gradient(90deg, #00f5ff, #6c63ff);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#submit-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px #00f5ff;
+}
+
+.reload-btn {
+    background: linear-gradient(90deg, #00f5a0, #00d9f5);
+    margin-top: 1.5rem;
+}
+
+.reload-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px #00f5a0;
+}
+
+/* Score */
+#score {
+    margin-top: 2rem;
+    font-size: 3rem;
+    color: #6c63ff;
+}
+
+/* Hidden by default */
+.show-score {
+    display: none;
+}
+
+/* Fade-in Animation */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
